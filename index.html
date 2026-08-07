@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UNITED HOLDINGS SL LTD</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html"><img class="site-logo" src="logo.png" alt="United Holdings logo" /><span>UNITED HOLDINGS SL LTD</span></a>
+        <nav id="main-nav" class="site-nav">
+          <a href="index.html">Home</a>
+          <a href="index.html#about">About</a>
+          <a href="fuel-station.html">Fuel Station</a>
+          <a href="mini-market.html">Mini Market</a>
+          <a href="restaurant.html">Restaurant</a>
+          <a href="hall-rental.html">Hall Rental</a>
+          <a href="vehicle-hire.html">Vehicle Hire</a>
+          <a href="consultancy.html">Consultancy</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="nav-toggle" aria-controls="main-nav" aria-expanded="false">
+          <span class="sr-only">Toggle navigation</span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero-section">
+        <div class="hero-slider">
+          <article class="hero-slide slide-1 active">
+            <div class="container hero-content">
+              <p class="eyebrow">One Brand. Many Services.</p>
+              <h1>One Trusted Destination</h1>
+              <p class="hero-copy">
+                Fuel, retail, dining, transport & consulting.
+              </p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="#services">Explore</a>
+                <a class="button button-secondary" href="contact.html">Contact</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="hero-slide slide-2">
+            <div class="container hero-content">
+              <p class="eyebrow">Built for Sierra Leone</p>
+              <h1>Reliable, Local Service</h1>
+              <p class="hero-copy">
+                Quality service across our businesses.
+              </p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="#services">Services</a>
+                <a class="button button-secondary" href="contact.html">Contact</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="hero-slide slide-3">
+            <div class="container hero-content">
+              <p class="eyebrow">A cohesive destination</p>
+              <h1>Everything in One Place</h1>
+              <p class="hero-copy">
+                Fuel, food, venues, vehicles & advisory — united for you.
+              </p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="#services">Explore</a>
+                <a class="button button-secondary" href="contact.html">Contact</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="hero-controls">
+          <div class="hero-dots" role="tablist" aria-label="Homepage slider navigation">
+            <button class="hero-dot active" type="button" data-slide="0" aria-label="Slide 1"></button>
+            <button class="hero-dot" type="button" data-slide="1" aria-label="Slide 2"></button>
+            <button class="hero-dot" type="button" data-slide="2" aria-label="Slide 3"></button>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section section-light">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">About Us</p>
+            <h2>One company. Diverse experiences.</h2>
+            <p>
+              UNITED HOLDINGS SL LTD provides integrated solutions across multiple industries, serving individuals and businesses with dependable, customer-first services.
+            </p>
+          </div>
+          <div class="split-grid">
+            <article>
+              <h3>Our Mission</h3>
+              <p>
+                To deliver reliable, professional services across fuel, retail, hospitality, transport, and advisory, while building enduring relationships in every community we serve.
+              </p>
+            </article>
+            <article>
+              <h3>Our Vision</h3>
+              <p>
+                To be the leading local partner for convenience, comfort, and smart business solutions across every service we offer.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section section-dark">
+        <div class="container">
+          <div class="section-heading light">
+            <p class="eyebrow">Services</p>
+            <h2>What we do</h2>
+            <p>
+              A portfolio of services built to support daily needs and long-term success for customers and partners.
+            </p>
+          </div>
+          <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4 bootstrap-service-row">
+            <div class="col">
+              <div class="card h-100 service-card fade-in service-card--fuel">
+                <div class="card-body d-flex flex-column align-items-center text-center">
+                  <div class="service-icon mb-4"><i class="bi bi-fuel-pump"></i></div>
+                  <h3 class="card-title">Fuel Station</h3>
+                  <p class="card-text">Fast fuel refueling, premium quality fuels, and convenient on-site services for motorists and fleets.</p>
+                  <a href="fuel-station.html" class="btn btn-success btn-sm mt-auto">Read More</a>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 service-card fade-in service-card--market">
+                <div class="card-body d-flex flex-column align-items-center text-center">
+                  <div class="service-icon mb-4"><i class="bi bi-cart3"></i></div>
+                  <h3 class="card-title">Mini Market</h3>
+                  <p class="card-text">A convenient store for groceries, snacks, essentials, and household supplies in one easy visit.</p>
+                  <a href="mini-market.html" class="btn btn-success btn-sm mt-auto">Read More</a>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 service-card fade-in service-card--restaurant">
+                <div class="card-body d-flex flex-column align-items-center text-center">
+                  <div class="service-icon mb-4"><i class="bi bi-restaurant"></i></div>
+                  <h3 class="card-title">Restaurant</h3>
+                  <p class="card-text">Fresh meals and relaxed dining with flavors tailored to local tastes and friendly service.</p>
+                  <a href="restaurant.html" class="btn btn-success btn-sm mt-auto">Read More</a>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 service-card fade-in service-card--hall">
+                <div class="card-body d-flex flex-column align-items-center text-center">
+                  <div class="service-icon mb-4"><i class="bi bi-building"></i></div>
+                  <h3 class="card-title">Hall Rental</h3>
+                  <p class="card-text">Flexible event spaces for celebrations, meetings, conferences, and community gatherings.</p>
+                  <a href="hall-rental.html" class="btn btn-success btn-sm mt-auto">Read More</a>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 service-card fade-in service-card--vehicle">
+                <div class="card-body d-flex flex-column align-items-center text-center">
+                  <div class="service-icon mb-4"><i class="bi bi-car-front"></i></div>
+                  <h3 class="card-title">Vehicle Hire</h3>
+                  <p class="card-text">Reliable transport solutions for personal travel, business trips, and short-term rentals.</p>
+                  <a href="vehicle-hire.html" class="btn btn-success btn-sm mt-auto">Read More</a>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 service-card fade-in service-card--consultancy">
+                <div class="card-body d-flex flex-column align-items-center text-center">
+                  <div class="service-icon mb-4"><i class="bi bi-briefcase"></i></div>
+                  <h3 class="card-title">Consultancy</h3>
+                  <p class="card-text">Professional advice for business planning, operations, compliance, and growth strategies.</p>
+                  <a href="consultancy.html" class="btn btn-success btn-sm mt-auto">Read More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-light" id="contact">
+        <div class="container contact-grid">
+          <div>
+            <div class="section-heading">
+              <p class="eyebrow">Contact</p>
+              <h2>Talk to us</h2>
+              <p>
+                Ready to learn more about our services or request a quote? Reach out and our team will connect with you.
+              </p>
+            </div>
+            <ul class="contact-list">
+              <li><strong>Address:</strong> 123 Business Avenue, Main City</li>
+              <li><strong>Phone:</strong> +44 1234 567890</li>
+              <li><strong>Email:</strong> hello@unitedholdings.com</li>
+            </ul>
+          </div>
+          <div class="contact-card">
+            <h3>Send a message</h3>
+            <form class="contact-form">
+              <label>
+                Name
+                <input type="text" name="name" placeholder="Your name" />
+              </label>
+              <label>
+                Email
+                <input type="email" name="email" placeholder="you@example.com" />
+              </label>
+              <label>
+                Message
+                <textarea name="message" rows="5" placeholder="Tell us how we can help"></textarea>
+              </label>
+              <button type="submit" class="button button-primary">Submit</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-top">
+        <div class="footer-grid">
+          <div class="footer-about">
+            <img src="logo.png" class="footer-logo" alt="United Holdings logo" />
+            <p>United Holdings (SL) Ltd is a diversified group providing fuel, retail, dining, venue hire, vehicle hire and consultancy services across Sierra Leone. One brand. Many trusted services.</p>
+          </div>
+
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="fuel-station.html">Fuel Station</a></li>
+               <li><a href="index.html#about">About</a></li>
+              <li><a href="mini-market.html">Mini Market</a></li>
+              <li><a href="restaurant.html">Restaurant</a></li>
+              <li><a href="hall-rental.html">Hall Rental</a></li>
+              <li><a href="vehicle-hire.html">Vehicle Hire</a></li>
+              <li><a href="consultancy.html">United Consultants</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-contact">
+            <h4>Contact</h4>
+            <ul>
+              <li><strong>Bo:</strong> 17 Kenema Road, Bo</li>
+              <li><strong>Freetown:</strong> 15 Wilkinson Road, Freetown</li>
+              <li><strong>Phone:</strong> +232 76 123456 / +232 76 654321</li>
+              <li><strong>Email:</strong> <a href="mailto:info@unitedholdings.sl">info@unitedholdings.sl</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-social">
+            <h4>Connect</h4>
+            <p class="social-icons">
+              <a href="#" class="social-link social-facebook" aria-label="Facebook" title="Facebook"><i class="bi bi-facebook social-icon" aria-hidden="true"></i></a>
+              <a href="#" class="social-link social-x" aria-label="X" title="X"><i class="bi bi-x social-icon" aria-hidden="true"></i></a>
+              <a href="#" class="social-link social-tiktok" aria-label="TikTok" title="TikTok">
+                <svg viewBox="0 0 256 256" width="18" height="18" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M205 72.5c-18.1 0-34.4-6.8-46.8-18.1v78.4c0 28.6-23.2 51.8-51.8 51.8-28.6 0-51.8-23.2-51.8-51.8S78 103 106.6 103c6.6 0 12.9 1.3 18.6 3.7V85.3c-6.9-2.6-14.8-4-22.8-4-40.6 0-73.6 33-73.6 73.6S62.4 228 103 228c40.6 0 73.6-33 73.6-73.6V96.9c7.2 6.3 16.2 10.1 26 10.1 2.1 0 4.2-.1 6.3-.4V72.5z" fill="currentColor"/></svg>
+              </a>
+              <a href="#" class="social-link social-linkedin" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin social-icon" aria-hidden="true"></i></a>
+            </p>
+            <h4>Newsletter</h4>
+            <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed');">
+              <input type="email" placeholder="Your email" aria-label="Email" />
+              <button type="submit" class="button button-primary">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <div class="footer-bottom-inner">
+          <p>© 2026 UNITED HOLDINGS SL LTD. All rights reserved.</p>
+          <div class="small-links"><a href="#">Privacy Policy</a> · <a href="#">Terms & Conditions</a></div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp chat -->
+    <a class="whatsapp-float" href="https://wa.me/23276123456?text=Hello%20United%20Holdings%20SL%20Ltd%20I%27d%20like%20to%20chat" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      <i class="bi bi-whatsapp" aria-hidden="true"></i>
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+

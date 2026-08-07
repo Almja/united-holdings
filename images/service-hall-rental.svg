@@ -1,0 +1,21 @@
+<svg width="400" height="240" viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="hallGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#142f26"/>
+      <stop offset="100%" stop-color="#27613c"/>
+    </linearGradient>
+    <radialGradient id="hallGlow" cx="30%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#c8f8b4" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#c8f8b4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="240" rx="28" fill="url(#hallGradient)" />
+  <circle cx="110" cy="70" r="70" fill="url(#hallGlow)" />
+  <path d="M100 142h200v42a12 12 0 0 1-12 12H112a12 12 0 0 1-12-12v-42z" fill="#fff" opacity="0.08"/>
+  <path d="M132 142v-64a20 20 0 0 1 20-20h96a20 20 0 0 1 20 20v64" fill="#d7f9c7" opacity="0.92"/>
+  <path d="M132 142h156" stroke="#fff" stroke-width="6" opacity="0.28"/>
+  <path d="M164 80v58" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.85"/>
+  <path d="M216 80v58" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.85"/>
+  <path d="M268 80v58" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.85"/>
+  <path d="M200 58h24" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.8"/>
+</svg>
